@@ -1,4 +1,4 @@
-## Welcome to the 13_Weblog wiki!
+# Welcome to the 13_Weblog wiki!
 
 Here on out, i am practically brainstorming and making it as aesthetically pleasing as possible.
 Use a framework for this to make it much interesting. 
@@ -9,7 +9,7 @@ Use a framework for this to make it much interesting.
 - A fun way to share one's opinion about the three fields to the world via a web platform
 - Learning about things like SEO would come in handy.
 
-# Innovative and creative features to see through                                                                                                              
+## Innovative and creative features to see through                                                                                                              
 
 1. Visual Design: Focus on creating a visually appealing and unique design for your blog. Use custom fonts, colors, and layout to create a distinctive look and feel. Consider using illustrations, animations, or interactive elements to enhance the visual experience.
 
